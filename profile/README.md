@@ -1,4 +1,4 @@
-<p align="center"><img width="25%" max-height="25%" src="https://cleanroommc.com/cleanroom.png"></p>
+<p align="center"><img width="50%" max-height="50%" src="https://raw.githubusercontent.com/Refitbench/.github/refs/heads/main/refitbench.png"></p>
 <h2 align="center">Refitbench</h2>
 <p align="center">Suborganization of CleanroomMC that concentrates on refitting, maintaining and developing old open-source mods on 1.12.2.</p>
 
